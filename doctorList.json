@@ -506,7 +506,7 @@
     "jobTitle": [
       "Consultant Ophthalmologist",
       "Refractive Surgeon",
-      "President of Malaysian Society of Ophthalmology"
+      "Former President of Malaysian Society of Ophthalmology"
     ],
     "education": ["MOphthal (Malaya)", "MBChB (Otago, NZ)"],
     "specialties": [
@@ -591,7 +591,7 @@
   {
     "title": "Dr.",
     "name": "Alex Yee Chau Sim",
-    "branchCode": ["Klang", "Shah Alam", "Kota Kemuning", "Cheras"],
+    "branchCode": ["Klang", "Kota Kemuning"],
     "jobTitle": ["Consultant Ophthalmologist", "Refractive Surgeon"],
     "education": ["MD (UKM)", "Doctor of Ophthalmology (UKM)"],
     "specialties": [
@@ -612,6 +612,33 @@
       "Dr. Alex is fluent in English, Bahasa Malaysia, Mandarin, Hokkien, and Cantonese, enabling him to connect with and care for patients from diverse backgrounds."
     ],
     "imageUrl": "/images/doctor/drAlexYeeChauSim.png"
+  },
+  {
+    "title": "Dr.",
+    "name": "Koh Yi Ni",
+    "branchCode": ["Ipoh"],
+    "jobTitle": ["Consultant Ophthalmologist", "Refractive Surgeon"],
+    "education": ["MD (USM)", "MMed Ophthal (USM)"],
+    "specialties": [
+      "LASIK / Laser Refractive Surgery (SMILE Pro, FemtoLASIK, ASA, PRESBYOND)",
+      "Comprehensive Ophthalmology and Cataract Surgery"
+    ],
+    "language": [
+      "English",
+      "Bahasa Malaysia",
+      "Mandarin",
+      "Cantonese",
+      "Hokkien",
+      "Teochew",
+      "Fuzhou"
+    ],
+    "abouts": [
+      "Dr. Koh Yi Ni is a consultant ophthalmologist, cataract, and refractive surgeon with over 15 years of experience. Fully registered with the Malaysian Medical Council since 2011, she holds an MD and Master of Medicine (Ophthalmology) from Universiti Sains Malaysia, as well as a Postgraduate Diploma in Refractive, Cornea and Lens Surgery from Spain. In 2018, she received the Ministry of Health Malaysia’s Excellent Service Award (APC) for her dedication to public healthcare.",
+      "Her clinical expertise focuses on advanced, evidence-based cataract and refractive surgical techniques tailored to each patient's lifestyle, including FLACS, SMILE Pro, CLEARMax, FemtoLASIK, TransPRK, and Implantable Collamer Lens (ICL) implantation.",
+      "With proficiency in English, Bahasa Malaysia, Mandarin, Cantonese, Hokkien, Teochew, and Fuzhou, Dr. Koh provides accessible and personalised care to patients from diverse backgrounds. She believes that exceptional eye care extends beyond surgical expertise, encompassing compassionate communication, patient education, and shared decision-making.",
+      "Her approach emphasises preventive eye care, regular eye examinations, and early detection to preserve vision and minimise preventable sight loss."
+    ],
+    "imageUrl": "/images/doctor/drKohYiNi.png"
   },
   {
     "title": "Dr.",

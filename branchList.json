@@ -212,7 +212,7 @@
       "fax": "+603-5638 4225",
       "email": "bandarsunway@optimax.com.my"
     },
-    "businessHours": ["Monday to Sunday: 8.00am - 5.00pm"],
+    "businessHours": ["Monday to Saturday: 8.00am - 5.00pm"],
     "navigation": {
       "waze": "waze://?ll=3.0721714,101.6071033&navigate=yes",
       "googleMaps": "https://maps.app.goo.gl/PpCwCDBEuZPruYwH7"
@@ -608,8 +608,8 @@
       "state": "Sarawak"
     },
     "contact": {
-      "phone": "+6082-26 8038",
-      "whatsapp": "+6016-426 9101",
+      "phone": "+6082-268 038",
+      "whatsapp": "+6082-268 038",
       "fax": "+6082-579 087",
       "email": "kuching@optimax.com.my"
     },
