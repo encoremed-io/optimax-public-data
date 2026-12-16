@@ -74,11 +74,7 @@
       "whatsapp": "+6016-828 8101",
       "email": "cheras@optimax.com.my"
     },
-    "businessHours": [
-      "Monday to Saturday: 9.00am - 6.00pm",
-      "1st Sunday of each month: 9.00am - 6.00pm",
-      "BUT STARTING OCTOBER 2026, BUSINESS HOURS WILL BE Tuesday to Saturday: 9.00am - 6.00pm"
-    ],
+    "businessHours": ["Tuesday to Saturday: 9.00am - 6.00pm"],
     "navigation": {
       "waze": "waze://?ll=3.0355107,101.7633199&navigate=yes",
       "googleMaps": "https://maps.app.goo.gl/uwojBKHRzYWgzm327"
